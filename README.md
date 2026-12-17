@@ -1,6 +1,6 @@
 # Hi there! 👋
 
-I'm a 20-year-old computer science student 💻 currently in my second year of university. I’m passionate about blending creativity, innovation, and technology to make a difference in the world. Here’s a little about me:
+I'm a 22-year-old computer science student 💻 currently in my second year of university. I’m passionate about blending creativity, innovation, and technology to make a difference in the world. Here’s a little about me:
 
 ## 🌟 Interests
 - **Photography** 📷: Capturing moments and exploring the world through a lens.
